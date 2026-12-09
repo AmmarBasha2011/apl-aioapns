@@ -1,20 +1,20 @@
 {
-  "name": "aioapns",
-  "package": "aioapns",
-  "version": "1.0.0",
-  "title": "مكتبة aioapns — مكتبة aioapns للغة APL للغة APL",
-  "description": "مكتبة aioapns للغة APL. كلمات عربية للغة APL تلف حزمة aioapns.",
-  "entry": "aioapns_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aioapns"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aioapns"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aioapns"
+ "name": "aioapns",
+ "package": "aioapns",
+ "version": "1.0.0",
+ "title": "مكتبة aioapns للغة APL",
+ "description": "مكتبة aioapns للغة APL. كلمات عربية للغة APL تلف حزمة aioapns.",
+ "entry": "aioapns_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aioapns"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aioapns"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aioapns"
 }
